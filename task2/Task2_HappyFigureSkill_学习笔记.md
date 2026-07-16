@@ -197,5 +197,5 @@ Do not render any title, legend, paragraph, footnote, random text, or structural
 ## 三、绘图工具入口（备查）
 
 - Nano（Gemini / Nano Banana）：https://gemini.google.com/
-- Qwen（Qwen Chat 图像生成，比阿里云百炼那个开发者控制台好用多了，直接贴 prompt 就能出图）：https://chat.qwen.ai/
+- Qwen（Qwen Chat 图像生成）：https://chat.qwen.ai/
 - GPT（ChatGPT，GPT-4o/GPT-image 现在已经是默认自带的图像生成能力）：https://chatgpt.com/
