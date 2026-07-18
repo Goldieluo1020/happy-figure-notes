@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 780" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#6E6E6E"/>
+    </marker>
+    <marker id="arwS" markerWidth="9" markerHeight="9" refX="1" refY="3" orient="auto">
+      <path d="M7,0 L0,3 L7,6 Z" fill="#6E6E6E"/>
+    </marker>
+    <radialGradient id="brain" cx="45%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#c9c9c9"/>
+      <stop offset="60%" stop-color="#9a9a9a"/>
+      <stop offset="100%" stop-color="#6d6d6d"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1440" height="780" fill="#ffffff"/>
+
+  <!-- ============ INPUT (brain) ============ -->
+  <g>
+    <rect x="40" y="248" width="132" height="132" rx="8" fill="url(#brain)" stroke="#3a3a3a" stroke-width="2"/>
+    <ellipse cx="106" cy="308" rx="46" ry="52" fill="#b7b7b7" opacity="0.55"/>
+    <ellipse cx="96" cy="300" rx="26" ry="30" fill="#8f8f8f" opacity="0.5"/>
+    <g stroke="#2b2b2b" stroke-width="1.4">
+      <line x1="73" y1="248" x2="73" y2="380"/><line x1="106" y1="248" x2="106" y2="380"/><line x1="139" y1="248" x2="139" y2="380"/>
+      <line x1="40" y1="281" x2="172" y2="281"/><line x1="40" y1="314" x2="172" y2="314"/><line x1="40" y1="347" x2="172" y2="347"/>
+    </g>
+    <text x="106" y="408" text-anchor="middle" font-size="21" fill="#262626">Low-Dose</text>
+    <text x="106" y="433" text-anchor="middle" font-size="21" fill="#262626">CT / PET Input</text>
+  </g>
+
+  <line x1="174" y1="314" x2="242" y2="314" stroke="#6E6E6E" stroke-width="3" marker-end="url(#arw)"/>
+
+  <!-- ============ WAVELET MODULE ============ -->
+  <g>
+    <rect x="250" y="160" width="226" height="300" rx="18" fill="#D2E3F3" stroke="#B4CFE6" stroke-width="2"/>
+    <rect x="282" y="250" width="46" height="46" rx="6" fill="#ffffff" stroke="#5f7fa0" stroke-width="1.6"/>
+    <path d="M286,273 Q292,258 298,273 Q304,288 310,273 Q316,258 322,273" fill="none" stroke="#2f5170" stroke-width="1.8"/>
+    <path d="M330,268 L346,232" fill="none" stroke="#6E6E6E" stroke-width="1.8" marker-end="url(#arw)"/>
+    <path d="M330,280 L346,306" fill="none" stroke="#6E6E6E" stroke-width="1.8" marker-end="url(#arw)"/>
+    <rect x="348" y="205" width="98" height="52" rx="4" fill="#ffffff" stroke="#5f7fa0" stroke-width="1.4"/>
+    <path d="M354,231 Q366,210 378,231 T402,231 T426,231 T444,231" fill="none" stroke="#2f5170" stroke-width="2"/>
+    <rect x="348" y="280" width="98" height="52" rx="4" fill="#ffffff" stroke="#5f7fa0" stroke-width="1.4"/>
+    <path d="M353,306 L359,289 L365,323 L371,292 L377,320 L383,289 L389,322 L395,293 L401,318 L407,290 L413,321 L419,297 L425,313 L431,299 L437,315 L443,306" fill="none" stroke="#2f5170" stroke-width="1.6"/>
+    <text x="363" y="392" text-anchor="middle" font-size="21" fill="#262626">Wavelet</text>
+    <text x="363" y="416" text-anchor="middle" font-size="21" fill="#262626">Transform-based</text>
+    <text x="363" y="440" text-anchor="middle" font-size="21" fill="#262626">Decomposition Module</text>
+  </g>
+
+  <!-- branch wiring -->
+  <line x1="476" y1="314" x2="500" y2="314" stroke="#6E6E6E" stroke-width="3"/>
+  <line x1="500" y1="175" x2="500" y2="533" stroke="#6E6E6E" stroke-width="3"/>
+  <line x1="500" y1="175" x2="530" y2="175" stroke="#6E6E6E" stroke-width="3" marker-end="url(#arw)"/>
+  <line x1="500" y1="533" x2="530" y2="533" stroke="#6E6E6E" stroke-width="3" marker-end="url(#arw)"/>
+
+  <!-- ============ LOW-FREQ STRUCTURAL EXPERT (top) ============ -->
+  <g>
+    <rect x="530" y="95" width="300" height="160" rx="18" fill="#D2E3F3" stroke="#B4CFE6" stroke-width="2"/>
+    <text x="680" y="128" text-anchor="middle" font-size="21" fill="#262626">Low-Frequency</text>
+    <text x="680" y="152" text-anchor="middle" font-size="21" fill="#262626">Structural Expert</text>
+    <g>
+      <rect x="644" y="194" width="66" height="50" rx="6" fill="#D68E5E" stroke="#B06F3E" stroke-width="1.6"/>
+      <rect x="653" y="185" width="66" height="50" rx="6" fill="#DE9C6F" stroke="#B06F3E" stroke-width="1.6"/>
+      <rect x="662" y="176" width="66" height="50" rx="6" fill="#E6AA82" stroke="#B06F3E" stroke-width="1.6"/>
+      <rect x="671" y="167" width="66" height="50" rx="6" fill="#EEB894" stroke="#B06F3E" stroke-width="1.6"/>
+    </g>
+  </g>
+
+  <!-- ============ CONTEXT-AWARE MODULATION (middle) ============ -->
+  <g>
+    <rect x="558" y="300" width="312" height="108" rx="16" fill="#FBE2CE" stroke="#F1C9A5" stroke-width="2"/>
+    <text x="668" y="334" text-anchor="middle" font-size="21" fill="#262626">Context-Aware</text>
+    <text x="668" y="357" text-anchor="middle" font-size="21" fill="#262626">Spatial-Channel</text>
+    <text x="668" y="380" text-anchor="middle" font-size="21" fill="#262626">Modulation</text>
+    <rect x="790" y="324" width="64" height="60" rx="8" fill="#E7A277" stroke="#C9824F" stroke-width="1.8"/>
+    <g stroke="#ffffff" stroke-width="2" fill="none">
+      <circle cx="808" cy="354" r="9"/>
+      <line x1="808" y1="341" x2="808" y2="345"/><line x1="808" y1="363" x2="808" y2="367"/>
+      <line x1="795" y1="354" x2="799" y2="354"/><line x1="817" y1="354" x2="821" y2="354"/>
+      <line x1="799" y1="345" x2="802" y2="348"/><line x1="814" y1="360" x2="817" y2="363"/>
+      <line x1="817" y1="345" x2="814" y2="348"/><line x1="802" y1="360" x2="799" y2="363"/>
+    </g>
+    <path d="M830,342 C840,342 839,366 847,366" fill="none" stroke="#ffffff" stroke-width="2" marker-end="url(#arw)"/>
+    <path d="M830,366 C840,366 839,342 847,342" fill="none" stroke="#ffffff" stroke-width="2" marker-end="url(#arw)"/>
+  </g>
+
+  <!-- ============ HIGH-FREQ TEXTURE EXPERT (bottom) ============ -->
+  <g>
+    <rect x="530" y="453" width="300" height="160" rx="18" fill="#FBE2CE" stroke="#F1C9A5" stroke-width="2"/>
+    <g>
+      <rect x="644" y="486" width="66" height="50" rx="6" fill="#D68E5E" stroke="#B06F3E" stroke-width="1.6"/>
+      <rect x="653" y="477" width="66" height="50" rx="6" fill="#DE9C6F" stroke="#B06F3E" stroke-width="1.6"/>
+      <rect x="662" y="468" width="66" height="50" rx="6" fill="#E6AA82" stroke="#B06F3E" stroke-width="1.6"/>
+      <rect x="671" y="459" width="66" height="50" rx="6" fill="#EEB894" stroke="#B06F3E" stroke-width="1.6"/>
+    </g>
+    <text x="680" y="562" text-anchor="middle" font-size="21" fill="#262626">High-Frequency</text>
+    <text x="680" y="586" text-anchor="middle" font-size="21" fill="#262626">Texture Expert</text>
+  </g>
+
+  <!-- bidirectional arrows expert <-> modulation (spaced out) -->
+  <line x1="770" y1="257" x2="770" y2="298" stroke="#6E6E6E" stroke-width="2.6" marker-start="url(#arwS)" marker-end="url(#arw)"/>
+  <line x1="770" y1="410" x2="770" y2="451" stroke="#6E6E6E" stroke-width="2.6" marker-start="url(#arwS)" marker-end="url(#arw)"/>
+
+  <!-- experts -> fusion collector -->
+  <line x1="830" y1="175" x2="898" y2="175" stroke="#6E6E6E" stroke-width="3"/>
+  <line x1="830" y1="533" x2="898" y2="533" stroke="#6E6E6E" stroke-width="3"/>
+  <line x1="898" y1="175" x2="898" y2="533" stroke="#6E6E6E" stroke-width="3"/>
+  <line x1="898" y1="354" x2="936" y2="354" stroke="#6E6E6E" stroke-width="3" marker-end="url(#arw)"/>
+
+  <!-- ============ FUSION MODULE ============ -->
+  <g>
+    <rect x="936" y="135" width="290" height="425" rx="18" fill="#D6E9DC" stroke="#B7D8C3" stroke-width="2"/>
+    <path d="M966,212 L966,470 L1194,412 L1194,268 Z" fill="#CDE6D4" stroke="#7FB597" stroke-width="2.2"/>
+    <text x="1081" y="170" text-anchor="middle" font-size="21" fill="#262626">Global Spectral</text>
+    <text x="1081" y="194" text-anchor="middle" font-size="21" fill="#262626">Attention</text>
+    <g stroke="#2b2b2b" stroke-width="1.3" fill="#ffffff">
+      <g>
+        <polygon points="1024,305 1140,287 1160,305 1044,323"/>
+        <line x1="1063" y1="299" x2="1083" y2="317"/><line x1="1102" y1="293" x2="1122" y2="311"/><line x1="1038" y1="311" x2="1150" y2="296"/>
+      </g>
+      <g>
+        <polygon points="1024,345 1140,327 1160,345 1044,363"/>
+        <line x1="1063" y1="339" x2="1083" y2="357"/><line x1="1102" y1="333" x2="1122" y2="351"/><line x1="1038" y1="351" x2="1150" y2="336"/>
+      </g>
+      <g>
+        <polygon points="1024,385 1140,367 1160,385 1044,403"/>
+        <line x1="1063" y1="379" x2="1083" y2="397"/><line x1="1102" y1="373" x2="1122" y2="391"/><line x1="1038" y1="391" x2="1150" y2="376"/>
+      </g>
+    </g>
+    <text x="1081" y="500" text-anchor="middle" font-size="21" fill="#262626">Frequency Domain</text>
+    <text x="1081" y="524" text-anchor="middle" font-size="21" fill="#262626">Feature Pyramid</text>
+    <text x="1081" y="548" text-anchor="middle" font-size="21" fill="#262626">Fusion Module</text>
+  </g>
+
+  <line x1="1226" y1="314" x2="1268" y2="314" stroke="#6E6E6E" stroke-width="3" marker-end="url(#arw)"/>
+
+  <!-- ============ OUTPUT ============ -->
+  <g>
+    <rect x="1270" y="248" width="132" height="132" rx="8" fill="#4E7FB5" stroke="#2f5175" stroke-width="2"/>
+    <g stroke="#ffffff" stroke-width="2">
+      <line x1="1303" y1="248" x2="1303" y2="380"/><line x1="1336" y1="248" x2="1336" y2="380"/><line x1="1369" y1="248" x2="1369" y2="380"/>
+      <line x1="1270" y1="281" x2="1402" y2="281"/><line x1="1270" y1="314" x2="1402" y2="314"/><line x1="1270" y1="347" x2="1402" y2="347"/>
+    </g>
+    <text x="1336" y="408" text-anchor="middle" font-size="21" fill="#262626">Reconstructed</text>
+    <text x="1336" y="433" text-anchor="middle" font-size="21" fill="#262626">Output</text>
+  </g>
+
+  <!-- ============ DOMAIN ADAPTATION (bottom) ============ -->
+  <!-- dashed feeds: all connect down to the adaptation box top (y=648) -->
+  <line x1="620" y1="648" x2="620" y2="615" stroke="#8a8a8a" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#arw)"/>
+  <line x1="862" y1="648" x2="862" y2="410" stroke="#8a8a8a" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#arw)"/>
+  <line x1="955" y1="648" x2="955" y2="562" stroke="#8a8a8a" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#arw)"/>
+
+  <g>
+    <rect x="400" y="648" width="585" height="88" rx="14" fill="#ffffff" stroke="#C4C4C4" stroke-width="1.6"/>
+    <!-- frozen pill -->
+    <rect x="416" y="666" width="250" height="52" rx="10" fill="#C6CFD8" stroke="#A7B2BE" stroke-width="1.6"/>
+    <g transform="translate(438,680)">
+      <rect x="0" y="10" width="22" height="16" rx="3" fill="#5a6470"/>
+      <path d="M4,10 V6 a7,7 0 0 1 14,0 V10" fill="none" stroke="#5a6470" stroke-width="2.4"/>
+    </g>
+    <text x="556" y="688" text-anchor="middle" font-size="19" fill="#262626">Frozen Pre-trained</text>
+    <text x="556" y="710" text-anchor="middle" font-size="19" fill="#262626">Backbone</text>
+    <!-- trainable pill -->
+    <rect x="688" y="666" width="282" height="52" rx="10" fill="#FBDDBF" stroke="#EEBE92" stroke-width="1.6"/>
+    <g transform="translate(708,680)">
+      <rect x="0" y="10" width="22" height="16" rx="3" fill="#C9824F"/>
+      <path d="M4,10 V6 a7,7 0 0 1 14,0" fill="none" stroke="#C9824F" stroke-width="2.4"/>
+    </g>
+    <text x="836" y="688" text-anchor="middle" font-size="19" fill="#262626">Trainable Modulation</text>
+    <text x="836" y="710" text-anchor="middle" font-size="19" fill="#262626">&amp; Fusion Modules</text>
+  </g>
+  <text x="692" y="762" text-anchor="middle" font-size="22" fill="#262626">New Scanner Domain Adaptation</text>
+</svg>
